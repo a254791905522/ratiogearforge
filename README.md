@@ -1,3 +1,3 @@
-# Clockwork Publish Site
+# RatioGear Forge Publish Site
 
-Static App Store support site for Clockwork.
+Static App Store support site for RatioGear Forge.
